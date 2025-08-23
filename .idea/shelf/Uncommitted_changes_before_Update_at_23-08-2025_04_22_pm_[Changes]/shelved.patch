@@ -1,0 +1,686 @@
+Index: 01 Essential Math and Statistics for Data Science/01 Introducing Sets & Set Operations.ipynb
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>{\r\n \"cells\": [\r\n  {\r\n   \"metadata\": {\r\n    \"collapsed\": true,\r\n    \"jupyter\": {\r\n     \"is_executing\": true\r\n    }\r\n   },\r\n   \"cell_type\": \"markdown\",\r\n   \"source\": \"## Set and Set Operations\",\r\n   \"id\": \"b23de4d2ebc597ce\"\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:35:52.449140Z\",\r\n     \"start_time\": \"2025-08-23T08:35:52.437289Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"integer_set = set([1,2,3,4,5])\\n\",\r\n    \"integer_set\"\r\n   ],\r\n   \"id\": \"faf640641ebe242b\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{1, 2, 3, 4, 5}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 2,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 2\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:36:16.887187Z\",\r\n     \"start_time\": \"2025-08-23T08:36:16.876969Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": \"type(integer_set)\",\r\n   \"id\": \"6f1323151eb3e141\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"set\"\r\n      ]\r\n     },\r\n     \"execution_count\": 3,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 3\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:38:41.191632Z\",\r\n     \"start_time\": \"2025-08-23T08:38:41.180685Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"float_Set = set((1.1,2.2,3.3,4.4,5.5))\\n\",\r\n    \"float_Set\"\r\n   ],\r\n   \"id\": \"48e6854bb7cdafbc\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{1.1, 2.2, 3.3, 4.4, 5.5}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 5,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 5\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:40:02.101515Z\",\r\n     \"start_time\": \"2025-08-23T08:40:02.088622Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"character_set = set('India')\\n\",\r\n    \"character_set\"\r\n   ],\r\n   \"id\": \"43250930a06a9a85\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'I', 'a', 'd', 'i', 'n'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 8,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 8\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:41:44.345109Z\",\r\n     \"start_time\": \"2025-08-23T08:41:44.337019Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"states_set = {'California','Texas','Florida','Alaska'}\\n\",\r\n    \"states_set\"\r\n   ],\r\n   \"id\": \"9026ecb7681d0459\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'Alaska', 'California', 'Florida', 'Texas'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 9,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 9\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:42:28.528804Z\",\r\n     \"start_time\": \"2025-08-23T08:42:28.519280Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"empty_set = set()\\n\",\r\n    \"empty_set\"\r\n   ],\r\n   \"id\": \"b9501554e2d7aa58\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"set()\"\r\n      ]\r\n     },\r\n     \"execution_count\": 11,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 11\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:42:46.643624Z\",\r\n     \"start_time\": \"2025-08-23T08:42:46.635067Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"y = {}\\n\",\r\n    \"y\"\r\n   ],\r\n   \"id\": \"6912f9a35a908d58\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 12,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 12\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:43:08.650051Z\",\r\n     \"start_time\": \"2025-08-23T08:43:08.644135Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": \"type(y)\",\r\n   \"id\": \"75f79a0dc04cbbbc\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"dict\"\r\n      ]\r\n     },\r\n     \"execution_count\": 13,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 13\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:44:15.456120Z\",\r\n     \"start_time\": \"2025-08-23T08:44:15.447104Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"numbers_set = {0,1,(2,3,4),5,2.718}\\n\",\r\n    \"numbers_set\"\r\n   ],\r\n   \"id\": \"fc75b0b8d14b00c9\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{(2, 3, 4), 0, 1, 2.718, 5}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 14,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 14\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:46:31.689343Z\",\r\n     \"start_time\": \"2025-08-23T08:46:31.684245Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"cities_codes = {'New York','San Fracisco', 'Boston', 'Los Angeles', 90210, 10011}\\n\",\r\n    \"cities_codes\"\r\n   ],\r\n   \"id\": \"4b8a8b2769261251\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{10011, 90210, 'Boston', 'Los Angeles', 'New York', 'San Fracisco'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 15,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 15\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:47:11.773451Z\",\r\n     \"start_time\": \"2025-08-23T08:47:11.768772Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": \"len(cities_codes)\",\r\n   \"id\": \"d3d88a894efe91c8\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"6\"\r\n      ]\r\n     },\r\n     \"execution_count\": 16,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 16\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:48:41.352232Z\",\r\n     \"start_time\": \"2025-08-23T08:48:41.346578Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"character_set = set('malayalam')\\n\",\r\n    \"character_set\"\r\n   ],\r\n   \"id\": \"f5d7cb2d204634dc\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'a', 'l', 'm', 'y'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 18,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 18\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:49:11.584720Z\",\r\n     \"start_time\": \"2025-08-23T08:49:11.578258Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"character_set = set('United States')\\n\",\r\n    \"character_set\"\r\n   ],\r\n   \"id\": \"db490379e3d5f21f\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{' ', 'S', 'U', 'a', 'd', 'e', 'i', 'n', 's', 't'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 19,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 19\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:50:40.148649Z\",\r\n     \"start_time\": \"2025-08-23T08:50:40.142025Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"name_set = {'Jonas','Kevin', 'Louise','Maureen','Kevin'}\\n\",\r\n    \"name_set\"\r\n   ],\r\n   \"id\": \"29383c56d58d1857\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'Jonas', 'Kevin', 'Louise', 'Maureen'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 20,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 20\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:51:15.640893Z\",\r\n     \"start_time\": \"2025-08-23T08:51:15.634861Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"name_set.add('Norma')\\n\",\r\n    \"name_set\"\r\n   ],\r\n   \"id\": \"bfbfdd38f25b2e4d\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'Jonas', 'Kevin', 'Louise', 'Maureen', 'Norma'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 21,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 21\r\n  },\r\n  {\r\n   \"metadata\": {\r\n    \"ExecuteTime\": {\r\n     \"end_time\": \"2025-08-23T08:51:52.612627Z\",\r\n     \"start_time\": \"2025-08-23T08:51:52.604696Z\"\r\n    }\r\n   },\r\n   \"cell_type\": \"code\",\r\n   \"source\": [\r\n    \"name_set.add('Jonas')\\n\",\r\n    \"name_set\"\r\n   ],\r\n   \"id\": \"e7705464a4d27a28\",\r\n   \"outputs\": [\r\n    {\r\n     \"data\": {\r\n      \"text/plain\": [\r\n       \"{'Jonas', 'Kevin', 'Louise', 'Maureen', 'Norma'}\"\r\n      ]\r\n     },\r\n     \"execution_count\": 23,\r\n     \"metadata\": {},\r\n     \"output_type\": \"execute_result\"\r\n    }\r\n   ],\r\n   \"execution_count\": 23\r\n  },\r\n  {\r\n   \"metadata\": {},\r\n   \"cell_type\": \"code\",\r\n   \"outputs\": [],\r\n   \"execution_count\": null,\r\n   \"source\": \"\",\r\n   \"id\": \"c88843130acbad24\"\r\n  },\r\n  {\r\n   \"metadata\": {},\r\n   \"cell_type\": \"code\",\r\n   \"outputs\": [],\r\n   \"execution_count\": null,\r\n   \"source\": \"\",\r\n   \"id\": \"2505ac0fb4d4cd89\"\r\n  },\r\n  {\r\n   \"metadata\": {},\r\n   \"cell_type\": \"code\",\r\n   \"outputs\": [],\r\n   \"execution_count\": null,\r\n   \"source\": \"\",\r\n   \"id\": \"d11cc87e149b7e58\"\r\n  }\r\n ],\r\n \"metadata\": {\r\n  \"kernelspec\": {\r\n   \"display_name\": \"Python 3\",\r\n   \"language\": \"python\",\r\n   \"name\": \"python3\"\r\n  },\r\n  \"language_info\": {\r\n   \"codemirror_mode\": {\r\n    \"name\": \"ipython\",\r\n    \"version\": 2\r\n   },\r\n   \"file_extension\": \".py\",\r\n   \"mimetype\": \"text/x-python\",\r\n   \"name\": \"python\",\r\n   \"nbconvert_exporter\": \"python\",\r\n   \"pygments_lexer\": \"ipython2\",\r\n   \"version\": \"2.7.6\"\r\n  }\r\n },\r\n \"nbformat\": 4,\r\n \"nbformat_minor\": 5\r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/01 Essential Math and Statistics for Data Science/01 Introducing Sets & Set Operations.ipynb b/01 Essential Math and Statistics for Data Science/01 Introducing Sets & Set Operations.ipynb
+--- a/01 Essential Math and Statistics for Data Science/01 Introducing Sets & Set Operations.ipynb	(revision f204034863e1c2b14d8d7026bbc37489b18f469e)
++++ b/01 Essential Math and Statistics for Data Science/01 Introducing Sets & Set Operations.ipynb	(date 1755945941880)
+@@ -1,483 +1,191 @@
+-{
+- "cells": [
+-  {
+-   "metadata": {
+-    "collapsed": true,
+-    "jupyter": {
+-     "is_executing": true
+-    }
+-   },
+-   "cell_type": "markdown",
+-   "source": "## Set and Set Operations",
+-   "id": "b23de4d2ebc597ce"
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:35:52.449140Z",
+-     "start_time": "2025-08-23T08:35:52.437289Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "integer_set = set([1,2,3,4,5])\n",
+-    "integer_set"
+-   ],
+-   "id": "faf640641ebe242b",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{1, 2, 3, 4, 5}"
+-      ]
+-     },
+-     "execution_count": 2,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 2
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:36:16.887187Z",
+-     "start_time": "2025-08-23T08:36:16.876969Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": "type(integer_set)",
+-   "id": "6f1323151eb3e141",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "set"
+-      ]
+-     },
+-     "execution_count": 3,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 3
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:38:41.191632Z",
+-     "start_time": "2025-08-23T08:38:41.180685Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "float_Set = set((1.1,2.2,3.3,4.4,5.5))\n",
+-    "float_Set"
+-   ],
+-   "id": "48e6854bb7cdafbc",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{1.1, 2.2, 3.3, 4.4, 5.5}"
+-      ]
+-     },
+-     "execution_count": 5,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 5
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:40:02.101515Z",
+-     "start_time": "2025-08-23T08:40:02.088622Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "character_set = set('India')\n",
+-    "character_set"
+-   ],
+-   "id": "43250930a06a9a85",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'I', 'a', 'd', 'i', 'n'}"
+-      ]
+-     },
+-     "execution_count": 8,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 8
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:41:44.345109Z",
+-     "start_time": "2025-08-23T08:41:44.337019Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "states_set = {'California','Texas','Florida','Alaska'}\n",
+-    "states_set"
+-   ],
+-   "id": "9026ecb7681d0459",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'Alaska', 'California', 'Florida', 'Texas'}"
+-      ]
+-     },
+-     "execution_count": 9,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 9
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:42:28.528804Z",
+-     "start_time": "2025-08-23T08:42:28.519280Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "empty_set = set()\n",
+-    "empty_set"
+-   ],
+-   "id": "b9501554e2d7aa58",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "set()"
+-      ]
+-     },
+-     "execution_count": 11,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 11
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:42:46.643624Z",
+-     "start_time": "2025-08-23T08:42:46.635067Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "y = {}\n",
+-    "y"
+-   ],
+-   "id": "6912f9a35a908d58",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{}"
+-      ]
+-     },
+-     "execution_count": 12,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 12
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:43:08.650051Z",
+-     "start_time": "2025-08-23T08:43:08.644135Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": "type(y)",
+-   "id": "75f79a0dc04cbbbc",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "dict"
+-      ]
+-     },
+-     "execution_count": 13,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 13
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:44:15.456120Z",
+-     "start_time": "2025-08-23T08:44:15.447104Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "numbers_set = {0,1,(2,3,4),5,2.718}\n",
+-    "numbers_set"
+-   ],
+-   "id": "fc75b0b8d14b00c9",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{(2, 3, 4), 0, 1, 2.718, 5}"
+-      ]
+-     },
+-     "execution_count": 14,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 14
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:46:31.689343Z",
+-     "start_time": "2025-08-23T08:46:31.684245Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "cities_codes = {'New York','San Fracisco', 'Boston', 'Los Angeles', 90210, 10011}\n",
+-    "cities_codes"
+-   ],
+-   "id": "4b8a8b2769261251",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{10011, 90210, 'Boston', 'Los Angeles', 'New York', 'San Fracisco'}"
+-      ]
+-     },
+-     "execution_count": 15,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 15
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:47:11.773451Z",
+-     "start_time": "2025-08-23T08:47:11.768772Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": "len(cities_codes)",
+-   "id": "d3d88a894efe91c8",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "6"
+-      ]
+-     },
+-     "execution_count": 16,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 16
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:48:41.352232Z",
+-     "start_time": "2025-08-23T08:48:41.346578Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "character_set = set('malayalam')\n",
+-    "character_set"
+-   ],
+-   "id": "f5d7cb2d204634dc",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'a', 'l', 'm', 'y'}"
+-      ]
+-     },
+-     "execution_count": 18,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 18
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:49:11.584720Z",
+-     "start_time": "2025-08-23T08:49:11.578258Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "character_set = set('United States')\n",
+-    "character_set"
+-   ],
+-   "id": "db490379e3d5f21f",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{' ', 'S', 'U', 'a', 'd', 'e', 'i', 'n', 's', 't'}"
+-      ]
+-     },
+-     "execution_count": 19,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 19
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:50:40.148649Z",
+-     "start_time": "2025-08-23T08:50:40.142025Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "name_set = {'Jonas','Kevin', 'Louise','Maureen','Kevin'}\n",
+-    "name_set"
+-   ],
+-   "id": "29383c56d58d1857",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'Jonas', 'Kevin', 'Louise', 'Maureen'}"
+-      ]
+-     },
+-     "execution_count": 20,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 20
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:51:15.640893Z",
+-     "start_time": "2025-08-23T08:51:15.634861Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "name_set.add('Norma')\n",
+-    "name_set"
+-   ],
+-   "id": "bfbfdd38f25b2e4d",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'Jonas', 'Kevin', 'Louise', 'Maureen', 'Norma'}"
+-      ]
+-     },
+-     "execution_count": 21,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 21
+-  },
+-  {
+-   "metadata": {
+-    "ExecuteTime": {
+-     "end_time": "2025-08-23T08:51:52.612627Z",
+-     "start_time": "2025-08-23T08:51:52.604696Z"
+-    }
+-   },
+-   "cell_type": "code",
+-   "source": [
+-    "name_set.add('Jonas')\n",
+-    "name_set"
+-   ],
+-   "id": "e7705464a4d27a28",
+-   "outputs": [
+-    {
+-     "data": {
+-      "text/plain": [
+-       "{'Jonas', 'Kevin', 'Louise', 'Maureen', 'Norma'}"
+-      ]
+-     },
+-     "execution_count": 23,
+-     "metadata": {},
+-     "output_type": "execute_result"
+-    }
+-   ],
+-   "execution_count": 23
+-  },
+-  {
+-   "metadata": {},
+-   "cell_type": "code",
+-   "outputs": [],
+-   "execution_count": null,
+-   "source": "",
+-   "id": "c88843130acbad24"
+-  },
+-  {
+-   "metadata": {},
+-   "cell_type": "code",
+-   "outputs": [],
+-   "execution_count": null,
+-   "source": "",
+-   "id": "2505ac0fb4d4cd89"
+-  },
+-  {
+-   "metadata": {},
+-   "cell_type": "code",
+-   "outputs": [],
+-   "execution_count": null,
+-   "source": "",
+-   "id": "d11cc87e149b7e58"
+-  }
+- ],
+- "metadata": {
+-  "kernelspec": {
+-   "display_name": "Python 3",
+-   "language": "python",
+-   "name": "python3"
+-  },
+-  "language_info": {
+-   "codemirror_mode": {
+-    "name": "ipython",
+-    "version": 2
+-   },
+-   "file_extension": ".py",
+-   "mimetype": "text/x-python",
+-   "name": "python",
+-   "nbconvert_exporter": "python",
+-   "pygments_lexer": "ipython2",
+-   "version": "2.7.6"
+-  }
+- },
+- "nbformat": 4,
+- "nbformat_minor": 5
+-}
++#%% md
++## Set and Set Operations
++#%%
++integer_set = set([1,2,3,4,5])
++integer_set
++#%%
++type(integer_set)
++#%%
++float_Set = set((1.1,2.2,3.3,4.4,5.5))
++float_Set
++#%%
++character_set = set('India')
++character_set
++#%%
++states_set = {'California','Texas','Florida','Alaska'}
++states_set
++#%%
++empty_set = set()
++empty_set
++#%%
++y = {}
++y
++#%%
++type(y)
++#%%
++numbers_set = {0,1,(2,3,4),5,2.718}
++numbers_set
++#%%
++cities_codes = {'New York','San Fracisco', 'Boston', 'Los Angeles', 90210, 10011}
++cities_codes
++#%%
++len(cities_codes)
++#%%
++character_set = set('malayalam')
++character_set
++#%%
++character_set = set('United States')
++character_set
++#%%
++name_set = {'Jonas','Kevin', 'Louise','Maureen','Kevin'}
++name_set
++#%%
++name_set.add('Norma')
++name_set
++#%%
++name_set.add('Jonas')
++name_set
++#%%
++states_set_01 = {'Washington','Minnesota','Utah','New Hampshire','Idaho', 'Michigan'}
++states_set_01
++#%%
++len(states_set_01)
++#%%
++states_set_02 = {'California','Texas','Minnesota','Massachusetts','Colorado','Utah','Florida','Michigan'}
++states_set_02
++#%%
++len(states_set_02)
++#%%
++states_union = states_set_01.union(states_set_02)
++states_union
++#%%
++len(states_union)
++#%%
++states_union = states_set_01 | states_set_02
++states_union
++#%%
++numbers_01 = [ i for i in range(0,10)]
++numbers_01
++#%%
++numbers_02 = [i for i in range(0,20,2)]
++numbers_02
++#%%
++set_02 = set(numbers_02)
++set_02
++#%%
++set_01 = set(numbers_01)
++set_01
++#%%
++print(f'Union of two sets: {set_01 | set_02}')
++#%%
++print(f'Union of two sets: {set_02 | set_01}')
++#%%
++print(f'Union of two sets: {set_01 | set_01}')
++#%%
++cs_topics_set_01 = {'C','C++','Java','DBMS'}
++cs_topics_set_01
++#%%
++cs_topics_set_02 = {'Java','Python','Machine Learning','Data Structures','DBMS'}
++cs_topics_set_02
++#%%
++cs_topics = cs_topics_set_01.intersection(cs_topics_set_02)
++cs_topics
++#%%
++cs_topics_set_01 & cs_topics_set_02
++#%%
++cs_topics_set_02 & cs_topics_set_01
++#%%
++cs_topics_set_01 & cs_topics_set_01
++#%%
++states_set_01
++#%%
++states_diff_set = states_set_01.difference(states_set_02)
++states_diff_set
++#%%
++states_diff_set = states_set_02.difference(states_set_01)
++states_diff_set
++#%%
++cs_topics_set_01
++#%%
++cs_topics_set_02
++#%%
++cs_topics_set_01 - cs_topics_set_02
++#%%
++cs_topics_set_02 - cs_topics_set_01
++#%%
++cs_topics_set_01 - cs_topics_set_01
++#%%
++states_set_01.symmetric_difference(states_set_02)
++#%%
++(states_set_01 | states_set_02) -  (states_set_01 & states_set_02)
++#%%
++cs_topics_set_01 ^ cs_topics_set_02
++#%%
++cs_topics_set_02 ^ cs_topics_set_01
++#%%
++(cs_topics_set_01 | cs_topics_set_02) - (cs_topics_set_01 & cs_topics_set_02)
++#%%
++cs_topics_set_01.isdisjoint(cs_topics_set_02)
++#%%
++cs_topics_set_01.isdisjoint(states_set_02)
++#%%
++integers = [i for i in range(1,6)]
++
++integers
++#%%
++more_integers = [n for n in range(-3, 7)]
++more_integers
++#%%
++B = set(more_integers)
++A = set(integers)
++#%%
++A.issubset(B)
++#%%
++B.issubset(A)
++#%%
++A.issubset(A)
++#%%
++B.issubset(B)
++#%%
++A <= B
++#%%
++B <= A
++#%%
++A < B
++#%%
++B < A
++#%%
++A < A
++#%%
++B < B
++#%%
++A = {'C','C++','Java','Python','R','Visual Basic','Javascript', 'PHP', 'Swift',"Go",'Ruby'}
++A
++#%%
++B = {'Java', 'Python', 'R', 'Javascript','Swift'}
++B
++#%%
++C = {'C','C++', 'Java', 'R','Machine Learning', 'Data Science'}
++C
++#%%
++A.issuperset(B)
++#%%
++A.issuperset(C)
++#%%
++A >= B
++#%%
++A >= C
++#%%
++B >= A
++#%%
++A >= A
++#%%
++B >= B
++#%%
++A > B
++#%%
++B > A
++#%%
++B > B
++#%%
++A > A
+\ No newline at end of file
